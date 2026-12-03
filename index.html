@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vulnerability Advisories — vulns.einsteinyap.com</title>
+<meta name="description" content="Security advisories and coordinated vulnerability disclosures with technical analysis, proof-of-concept code, detection guidance, and mitigations.">
+<link rel="canonical" href="https://vulns.einsteinyap.com/">
+<style>
+  :root{
+    --bg:#fbfbfd; --fg:#15171c; --muted:#5b616e; --line:#e3e5ea;
+    --accent:#b42318; --accent-bg:#fef3f2;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e1116; --fg:#e8eaf0; --muted:#a0a7b4; --line:#262b36;
+           --accent:#ff6b5e; --accent-bg:#2a1412; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  main{max-width:920px;margin:0 auto;padding:3rem 1.25rem 5rem}
+  a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
+  .kicker{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 .6rem}
+  h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.2;margin:0 0 .9rem;letter-spacing:-.02em}
+  .lede{font-size:1.08rem;color:var(--muted);max-width:70ch;margin:.7rem 0}
+  .count{display:inline-block;margin-top:1.2rem;font-size:.78rem;font-weight:600;
+         padding:.28rem .6rem;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+  h2.section{font-size:1.25rem;margin:3rem 0 .8rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+  .card{display:block;border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.3rem;
+        margin:1rem 0;text-decoration:none;transition:border-color .15s ease}
+  .card:hover{border-color:var(--accent);color:inherit}
+  .card .id{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+            font-weight:700;margin:0 0 .35rem}
+  .card h2{font-size:1.15rem;line-height:1.35;margin:0 0 .45rem;padding:0;border:0;letter-spacing:-.01em}
+  .card .summary{margin:0;color:var(--muted);font-size:.94rem}
+  .tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.85rem}
+  .tag{font-size:.75rem;font-weight:600;padding:.2rem .55rem;border:1px solid var(--line);
+       border-radius:999px;color:var(--muted)}
+  .tag.crit{color:var(--accent);border-color:var(--accent);background:var(--accent-bg)}
+  p{margin:.7rem 0}
+  .muted{color:var(--muted)}
+  footer{margin-top:4rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+  @media (max-width:700px){
+    main{padding:2rem 1rem 4rem}
+    .card{padding:1rem}
+  }
+</style>
+</head>
+<body>
+<main>
+
+<p class="kicker">Security Research · vulns.einsteinyap.com</p>
+<h1>Vulnerability Advisories</h1>
+<p class="lede">Coordinated vulnerability disclosures with root-cause analysis, proof-of-concept code,
+detection guidance, and mitigations.</p>
+<span class="count">1 advisory · 1 CVE</span>
+
+<h2 class="section">Advisories</h2>
+
+<a class="card" href="cve-2026-143811/">
+  <p class="id">CVE-2026-143811</p>
+  <h2>Survey™ Project Webapplication: unauthenticated RCE via the Filemanager ASP.NET connector</h2>
+  <p class="summary">The bundled CKEditor Filemanager ASP.NET connector performs no authentication and takes
+  filesystem paths from the request, enabling unauthenticated file upload, file read, file delete, and
+  remote code execution.</p>
+  <div class="tags">
+    <span class="tag crit">CVSS 3.1 · 9.8 Critical</span>
+    <span class="tag">Affected 2.2 – 2.5</span>
+    <span class="tag">Published 2026-11-08</span>
+  </div>
+</a>
+
+<h2 class="section">About</h2>
+<p>These advisories and their proof-of-concept code are published for defensive research and authorized
+testing only. Do not use them against systems you do not own or lack explicit permission to test.</p>
+<p class="muted">CVE identifiers are assigned by VulDB where noted.</p>
+
+<footer>
+  <p>vulns.einsteinyap.com · © 2026</p>
+</footer>
+
+</main>
+</body>
+</html>
